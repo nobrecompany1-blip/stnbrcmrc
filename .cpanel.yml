@@ -1,0 +1,9 @@
+---
+# Deploy do site da Nobre pelo cPanel (Git Version Control > Deploy HEAD Commit).
+# Copia SÓ o conteúdo de publicar/ para o public_html, por cima dos arquivos de mesmo nome.
+# Não apaga nada: as pastas dos subdomínios, o .htaccess e os outros arquivos do
+# public_html ficam como estão.
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp -R publicar/. $DEPLOYPATH

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1024 1024" width="1024" height="1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Paid traffic target and cursor</title>
+  <defs>
+    <linearGradient id="gold-grad" x1="190" y1="170" x2="850" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d9a8" />
+      <stop offset="0.48" stop-color="#bea16a" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="target" stroke="url(#gold-grad)" stroke-width="32" stroke-linejoin="bevel">
+    <path d="M342 170H598L778 350V606L598 786H342L162 606V350Z" />
+    <path d="M379 260H561L688 387V569L561 696H379L252 569V387Z" />
+    <path d="M416 350H524L598 424V532L524 606H416L342 532V424Z" />
+  </g>
+  <path id="cursor" d="M470 478L487 461L783 592L702 633L862 793V817L817 862H793L633 702L592 783Z" fill="url(#gold-grad)" />
+</svg>

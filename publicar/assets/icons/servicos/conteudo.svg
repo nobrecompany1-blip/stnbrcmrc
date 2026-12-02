@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+  <title>Content guidance</title>
+  <defs>
+    <linearGradient id="gold-grad" x1="220" y1="210" x2="804" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3d9a8" />
+      <stop offset="0.5" stop-color="#bea16a" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="content-guidance" fill="url(#gold-grad)">
+    <path id="tripod" d="M424 574H456V615H568V574H600V631L584 647H548L724 823V841L708 857H690L528 695V849L512 865H496L480 849V695L318 857H300L284 841V823L460 647H440L424 631Z" />
+    <path id="phone-frame" fill-rule="evenodd" d="M244 230H780L824 274V548L780 592H244L200 548V274ZM258 262 232 288V534L258 560H766L792 534V288L766 262Z" />
+    <path id="screen-frame" fill-rule="evenodd" d="M330 270H694L724 300V522L694 552H330L300 522V300ZM344 302 332 314V508L344 520H680L692 508V314L680 302Z" />
+    <path id="play" fill-rule="evenodd" d="M438 333H456L602 421V439L456 527H438L426 515V345ZM458 372V488L554 430Z" />
+    <path id="speaker" d="M258 350H266L278 362V460L266 472H258L246 460V362Z" />
+    <path id="home" fill-rule="evenodd" d="M748 384H768L786 402V422L768 440H748L730 422V402ZM752 404 750 406V418L752 420H764L766 418V406L764 404Z" />
+    <path id="mount" d="M424 230V207L444 187H580L600 207V230H568V219H456V230Z" />
+  </g>
+</svg>

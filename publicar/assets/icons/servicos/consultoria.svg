@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1024 1024" width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <title>Sales consulting</title>
+  <desc>Three rising chamfered bar outlines and an upward arrow in metallic gold on a transparent background.</desc>
+  <defs>
+    <linearGradient id="gold" x1="15%" y1="10%" x2="88%" y2="95%">
+      <stop offset="0" stop-color="#f3d9a8" />
+      <stop offset="0.35" stop-color="#d8bc86" />
+      <stop offset="0.67" stop-color="#ad935f" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="sales-consulting" fill="url(#gold)">
+    <path id="growth-arrow" d="M172 533 683 198 619 133 650 102H822L852 132V306L823 335 753 265 195 611 172 588Z" />
+    <path id="rising-columns" fill-rule="evenodd" d="M146 837H187V675L225 637H341L379 675V837H415V550L453 512H566L604 550V837H639V411L677 373H793L831 411V837H878L906 865V886L878 914H146L118 886V865ZM225 837H341V691L325 675H241L225 691ZM453 837H566V566L550 550H469L453 566ZM677 837H793V427L777 411H693L677 427Z" />
+  </g>
+</svg>

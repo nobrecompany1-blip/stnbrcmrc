@@ -1,0 +1,12 @@
+# Só vão para o repositório o site pronto (publicar/) e o que publica ele.
+# Fica de fora: o kit inteiro da skill (assets/, 54 MB), capturas, rascunhos e arquivos brutos.
+# A pasta assets/ continua neste computador; o build.py copia dela o que o site usa.
+/*
+!/index.html
+!/share.jpg
+!/build.py
+!/.cpanel.yml
+!/.gitignore
+!/LEIA-ME.md
+!/.gitattributes
+!/publicar/

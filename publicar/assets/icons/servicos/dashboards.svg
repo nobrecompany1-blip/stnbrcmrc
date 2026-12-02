@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+  <title>Real-time dashboard transparency</title>
+  <defs>
+    <linearGradient id="gold-grad" x1="170" y1="180" x2="850" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d9a8" />
+      <stop offset="0.48" stop-color="#b99a60" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="dashboard" stroke="url(#gold-grad)" stroke-width="36" stroke-linejoin="miter" stroke-linecap="butt">
+    <path id="screen" d="M190 180H834L880 226V694L834 740H190L144 694V226Z" />
+    <path id="stand" d="M450 740V812H356L324 844H700L668 812H574V740" />
+    <path id="rising-chart" d="M224 430L350 334L458 394L600 252" />
+    <circle id="live-dot" cx="780" cy="280" r="23" fill="url(#gold-grad)" stroke="none" />
+    <path id="short-bar" d="M230 650V552L246 536H276L292 552V650Z" fill="url(#gold-grad)" stroke="none" />
+    <path id="tall-bar" d="M338 650V484L354 468H384L400 484V650Z" fill="url(#gold-grad)" stroke="none" />
+    <g id="gauge">
+      <circle cx="642" cy="548" r="120" />
+      <path d="M642 446V474M540 548H568M716 548H744" />
+      <path d="M642 548L708 482" />
+      <circle cx="642" cy="548" r="20" fill="url(#gold-grad)" stroke="none" />
+    </g>
+  </g>
+</svg>

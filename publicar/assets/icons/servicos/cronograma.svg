@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1024 1024" width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <title>Sales action calendar</title>
+  <defs>
+    <linearGradient id="gold" x1="220" y1="180" x2="814" y2="852" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d9a8" />
+      <stop offset="0.48" stop-color="#b99a60" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="calendar" fill="none" stroke="url(#gold)" stroke-width="26" stroke-linejoin="miter" stroke-linecap="butt">
+    <path id="page" d="M310 270H246L202 314V808L246 852H778L822 808V314L778 270H714M386 270H638" />
+    <path id="left-ring" d="M330 162H366L386 182V310L366 330H330L310 310V182Z" />
+    <path id="right-ring" d="M658 162H694L714 182V310L694 330H658L638 310V182Z" />
+    <path id="header-rule" d="M202 374H822" />
+    <g id="days" stroke-width="20">
+      <path d="M264 420H336L348 432V500L336 512H264L252 500V432Z" />
+      <path d="M406 420H478L490 432V500L478 512H406L394 500V432Z" />
+      <path d="M548 420H620L632 432V500L620 512H548L536 500V432Z" />
+      <path d="M690 420H762L774 432V500L762 512H690L678 500V432Z" />
+      <path d="M264 558H336L348 570V638L336 650H264L252 638V570Z" />
+      <path d="M406 558H478L490 570V638L478 650H406L394 638V570Z" />
+      <path d="M548 558H620L632 570V638L620 650H548L536 638V570Z" />
+      <path d="M690 558H762L774 570V638L762 650H690L678 638V570Z" />
+      <path d="M264 696H336L348 708V776L336 788H264L252 776V708Z" />
+      <path d="M406 696H478L490 708V776L478 788H406L394 776V708Z" />
+      <path d="M548 696H620L632 708V776L620 788H548L536 776V708Z" />
+      <path d="M690 696H762L774 708V776L762 788H690L678 776V708Z" />
+    </g>
+    <path id="completed-action" d="M557 602L576 621L612 585" stroke-width="18" />
+  </g>
+</svg>

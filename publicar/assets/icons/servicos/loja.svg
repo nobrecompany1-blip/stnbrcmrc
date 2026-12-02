@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+  <title>Online store creation</title>
+  <defs>
+    <linearGradient id="gold-grad" x1="160" y1="150" x2="864" y2="874" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d9a8" />
+      <stop offset="1" stop-color="#6b5a38" />
+    </linearGradient>
+  </defs>
+  <g id="online-store" stroke="url(#gold-grad)" stroke-width="28" stroke-linejoin="miter" stroke-linecap="butt">
+    <path id="browser-frame" d="M198 154H826L870 198V826L826 870H198L154 826V198Z" />
+    <path id="browser-divider" d="M154 282H870" />
+    <g id="browser-controls" fill="url(#gold-grad)" stroke="none">
+      <path d="M211 201H227L237 211V227L227 237H211L201 227V211Z" />
+      <path d="M277 201H293L303 211V227L293 237H277L267 227V211Z" />
+      <path d="M343 201H359L369 211V227L359 237H343L333 227V211Z" />
+    </g>
+    <g id="storefront">
+      <path id="awning-outline" d="M250 444L318 350H706L774 444V480L748 506H696L670 480L644 506H590L564 480L538 506H486L460 480L434 506H380L354 480L328 506H276L250 480Z" />
+      <path id="awning-panels" d="M354 480L390 350M460 480L470 350M564 480L554 350M670 480L634 350" />
+      <path id="shop-walls" d="M300 506V770H724V506" />
+      <path id="shop-base" d="M272 770H752L774 792V814H250V792Z" />
+    </g>
+    <g id="shopping-bag">
+      <path id="bag-body" d="M422 602H602L626 716L608 734H416L398 716Z" />
+      <path id="bag-handle" d="M464 634V578L484 558H540L560 578V634" />
+    </g>
+  </g>
+</svg>
